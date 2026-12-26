@@ -1,10 +1,12 @@
 # Kirmes Launcher
 
-25 Mods für Fairground Online im Einzelspieler. Kostenlos für Windows x64.
+26 Mods für Fairground Online im Einzelspieler. Kostenlos für Windows x64.
 
 **[Windows-Setup](https://github.com/PixelTreff/kirmes-launcher/releases/latest/download/KirmesLauncher-Setup.exe)** · **[ZIP-Alternative](https://github.com/PixelTreff/kirmes-launcher/releases/latest/download/KirmesLauncher.zip)** · [Downloadseite](https://pixeltreff.github.io/kirmes-launcher/) · [Versionen](https://github.com/PixelTreff/kirmes-launcher/releases)
 
-**Aktuell · Kirmes Launcher 1.15.27**
+**[Kirmes Launcher 1.15.48 · Alle Änderungen](https://github.com/PixelTreff/kirmes-launcher/releases/tag/v1.15.48)**
+
+Das Eingangstor folgt dem Ladebalken und deiner Lichtstimmung. Kontostand und Zustand erscheinen beim Laden der Karriere gemeinsam. Mit F8 schaltest du die Anzeigen ein und aus.
 
 Die Mod-Übersicht, Beschreibungen und Bedienhinweise findest du nach der Freigabe im Launcher.
 
@@ -19,11 +21,11 @@ Der Kirmes Launcher ist ein Fanprojekt von PixelTreff für den Einzelspieler. Sc
 1. Installiere Fairground Online über Steam. Starte das Spiel einmal und schließe es wieder.
 2. Installiere den Launcher unter Windows x64 mit Microsoft Edge WebView2 oder entpacke die ZIP vollständig in einen eigenen Ordner außerhalb des Spiels.
 3. Melde dich über Discord an. Die Freigabe wird beim PixelTreff-Team beantragt. Eine neue Installation oder eine frisch entpackte ZIP benötigt eine eigene Freigabe.
-4. Starte Fairground Online über den freigegebenen Launcher. Das Paket ist für den Einzelspieler vorgesehen.
+4. Starte Fairground Online über den freigegebenen Launcher. Bei einem direkten Steam-Start bleiben die Funktionen des Pakets für diese Spielsitzung aus. Ein später geöffnetes Launcher-Fenster aktiviert sie erst bei einem neuen Spielstart über den Launcher.
 
 ## Updates
 
-Sichere vor einem Update deine Karriere und schließe das Spiel. Für den Umstieg auf 1.15.27 ist wegen des neuen Update-Signaturschlüssels einmalig das aktuelle Setup (oder die ZIP) erforderlich. Danach aktualisierst du den Launcher und die verwendeten Mods wieder im Update-Center. Normale Updates im selben Ordner behalten die Freigabe.
+Sichere vor einem Update deine Karriere und schließe das Spiel. Ab Version 1.15.27 kannst du den Launcher und die verwendeten Mods über das Update-Center aktualisieren. Bei älteren Versionen benötigst du wegen des geänderten Signaturschlüssels einmalig das aktuelle Setup oder die ZIP-Datei. Normale Updates im selben Ordner behalten die Freigabe.
 
 [Datenschutz](https://pixeltreff.github.io/kirmes-launcher/datenschutz.html) · [Impressum](https://pixeltreff.github.io/kirmes-launcher/impressum.html) · [Fehler melden](https://github.com/PixelTreff/kirmes-launcher/issues)
 
