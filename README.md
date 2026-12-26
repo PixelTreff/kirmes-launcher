@@ -4,9 +4,9 @@
 
 **[Windows-Setup](https://github.com/PixelTreff/kirmes-launcher/releases/latest/download/KirmesLauncher-Setup.exe)** · **[ZIP-Alternative](https://github.com/PixelTreff/kirmes-launcher/releases/latest/download/KirmesLauncher.zip)** · [Downloadseite](https://pixeltreff.github.io/kirmes-launcher/) · [Versionen](https://github.com/PixelTreff/kirmes-launcher/releases)
 
-**[Kirmes Launcher 1.15.48 · Alle Änderungen](https://github.com/PixelTreff/kirmes-launcher/releases/tag/v1.15.48)**
+**[Kirmes Launcher 1.15.49 · Alle Änderungen](https://github.com/PixelTreff/kirmes-launcher/releases/tag/v1.15.49)**
 
-Das Eingangstor folgt dem Ladebalken und deiner Lichtstimmung. Kontostand und Zustand erscheinen beim Laden der Karriere gemeinsam. Mit F8 schaltest du die Anzeigen ein und aus.
+Bei der Installation und beim ersten Start bestätigst du die Mod-Hinweise. Sind die dynamischen Preise aus, kannst du den Ticketpreis an der geschlossenen Kasse wieder mit den Pfeilen ändern.
 
 Die Mod-Übersicht, Beschreibungen und Bedienhinweise findest du nach der Freigabe im Launcher.
 
