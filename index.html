@@ -24,6 +24,16 @@
 .pt-usage h3{margin:0 0 7px;font:650 19px/1.35 "Segoe UI",sans-serif;color:#f2f7ff}
 .pt-usage p{margin:0;max-width:none;font:400 16px/1.6 "Segoe UI",sans-serif;color:#becde0}
 .pt-usage a{color:#63efcf;text-decoration:underline;text-underline-offset:3px}.pt-usage a:hover,.pt-usage a:focus-visible{color:#f2f7ff}
+#mod-hinweise{display:block;overflow-wrap:anywhere}
+#mod-hinweise .pt-intro{margin:10px 0 24px;max-width:76ch;text-wrap:pretty}
+#mod-hinweise .mod-topics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(28px,4vw,48px);row-gap:24px}
+#mod-hinweise .pt-part{grid-template-columns:40px minmax(0,1fr);grid-template-rows:auto 1fr;gap:12px 14px;align-items:center;padding:24px 0 0;border-top:1px solid #314459}
+#mod-hinweise .pt-ico{width:40px;height:40px}
+#mod-hinweise svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;filter:none}
+#mod-hinweise h3{margin:0;text-wrap:balance}
+#mod-hinweise .pt-part p{grid-column:1/-1;align-self:start;text-wrap:pretty}
+#mod-hinweise strong{font-weight:600;color:#eef6ff}
+@media(max-width:900px){#mod-hinweise .mod-topics{grid-template-columns:minmax(0,1fr);row-gap:20px}#mod-hinweise .pt-part{padding-top:20px;gap:10px 12px}}
 @media(max-width:600px){.pt-usage .pt-part{grid-template-columns:32px minmax(0,1fr);gap:10px;padding:18px 0}.pt-usage .pt-ico{width:32px;height:32px;border-radius:9px}.pt-usage .pt-ico svg{width:20px}.pt-usage p{grid-column:1/-1;font-size:15px}.pt-usage .pt-part>div{display:contents}.pt-usage h3{align-self:center;margin:0;font-size:17px}}
 </style>
 <main><header><b><span>✳</span> Kirmes Launcher</b><nav aria-label="Hauptmenü"><a href="#news">News</a><a href="#zugang">Zugang</a><a href="https://github.com/PixelTreff/kirmes-launcher/releases">Versionen ↗</a></nav><a class="pt-button" href="https://discord.gg/4pNVFHYAgg" target="_blank" rel="noopener noreferrer" aria-label="PixelTreff auf Discord öffnen (neuer Tab)" title="PixelTreff auf Discord öffnen"><svg aria-hidden="true" class="pt-symbol" viewBox="0 0 24 24" fill="currentColor"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/></svg>Discord<svg aria-hidden="true" class="pt-arrow" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13 13 3M4 3h9v9"/></svg></a></header><aside id="compat" aria-label="Spielversion prüfen">
@@ -305,12 +315,30 @@ header nav{margin-left:auto;flex-wrap:wrap}
 <div><small>02 · Zugang</small><h2>Launcher freischalten</h2><p>Starte den Launcher und melde dich mit Discord an. Nach der Freigabe durch das Team kannst du deine Mods auswählen und die Anleitungen lesen.</p><p>Das Setup lässt den Spielordner unverändert. Erst auf deine Auswahl hin werden MelonLoader und Mods eingerichtet. Starte das Spiel über „Spiel starten“ im Launcher. Bei einem direkten Steam-Start bleiben die Funktionen der 26 Mods für diese Spielsitzung aus.</p></div>
 <div><small>03 · Updates</small><h2>Ein Klick genügt</h2><p>Schließe das Spiel und klicke im Launcher auf <b>Aktualisieren</b>. Deaktivierte Mods bleiben aus. Für eine Neuinstallation kannst du alternativ die ZIP vollständig in einen eigenen Ordner entpacken.</p></div></article>
 <section class="pt-usage" id="mod-hinweise" aria-labelledby="mod-hinweise-title">
-<div class="pt-top"><h2 id="mod-hinweise-title">Hinweise zu Mods</h2></div>
-<p class="pt-intro">Der Launcher und die Mods sind ein inoffizielles Fanprojekt für den Einzelspieler.</p>
-<div class="pt-part"><span class="pt-ico" aria-hidden="true">!</span><div><h3>Support und Stabilität</h3><p>Coaster Galaxy World leistet bei installierten Mods keinen Support. Wende dich bei Problemen an den jeweiligen Modentwickler. Mods können die Stabilität und Leistung des Spiels beeinträchtigen. Sichere deinen Spielstand vor der Installation.</p></div></div>
-<div class="pt-part"><span class="pt-ico" aria-hidden="true">€</span><div><h3>Kostenlos und freiwillige Spenden</h3><p>Die Mods sind kostenlos. Freiwillige Spenden sind möglich, bringen aber keine Vorteile, Freischaltungen oder exklusiven Inhalte.</p></div></div>
-<div class="pt-part"><span class="pt-ico" aria-hidden="true">i</span><div><h3>Fahrgeschäfte und Mehrspielerbetrieb</h3><p>Die eigenen Mods erweitern bestehende Fahrgeschäfte. Neue eigene Fahrgeschäfte sind von der Duldung ausgenommen. Mods dürfen den Mehrspielerbetrieb und andere Spieler nicht beeinflussen. Die Duldung ist an Bedingungen gebunden und kann geändert oder zurückgenommen werden.</p></div></div>
-<div class="pt-part"><span class="pt-ico" aria-hidden="true">©</span><div><h3>Spielinhalte</h3><p>Die Nachricht des CGW-Teams enthält keine allgemeine Freigabe zur Nutzung von Modellen, Texturen oder anderen Spielinhalten. Für externe Mods und Inhalte gelten die Rechte ihrer jeweiligen Inhaber.</p></div></div>
+<h2 id="mod-hinweise-title">Hinweise zu Mods</h2>
+<p class="pt-intro">Der Kirmes Launcher und unsere Mods sind ein inoffizielles Fanprojekt für den Einzelspielermodus von Fairground Online.</p>
+<div class="mod-topics">
+  <div class="pt-part">
+    <span class="pt-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v5c0 5 3.8 8.3 8 10 4.2-1.7 8-5 8-10V6Z M12 8v4.5 M12 16h.01"/></svg></span>
+    <h3>Support und Stabilität</h3>
+    <p><strong>Sichere deinen Spielstand vor der Installation.</strong> Mods können die Leistung und Stabilität des Spiels beeinträchtigen. Coaster Galaxy World bietet bei installierten Mods keinen Support. Wende dich bei Problemen an das Team der jeweiligen Mod.</p>
+  </div>
+  <div class="pt-part">
+    <span class="pt-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20.5 5.7a5.3 5.3 0 0 0-7.5 0l-1 1-1-1a5.3 5.3 0 0 0-7.5 7.5L12 21l8.5-7.8a5.3 5.3 0 0 0 0-7.5Z"/></svg></span>
+    <h3>Von Kirmesfans für Kirmesfans</h3>
+    <p>Wir entwickeln die Mods, die wir selbst gerne spielen. Den Kirmes Launcher und alle unsere Mods bekommst du kostenlos. Was fehlt dir noch für deinen perfekten Kirmestag? Erzähl uns davon auf <a href="#discord">Discord</a>.</p>
+  </div>
+  <div class="pt-part">
+    <span class="pt-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="10" r="8"/><circle cx="12" cy="10" r="1.5"/><path d="m6 22 6-12 6 12M4 22h16M12 2v6.5M4 10h6.5m3 0H20"/></svg></span>
+    <h3>Fahrgeschäfte und Mehrspieler</h3>
+    <p>Unsere Mods erweitern bestehende Fahrgeschäfte. Die Duldung von Coaster Galaxy World gilt nicht für neue eigene Fahrgeschäfte. Sie ist an Bedingungen gebunden und kann geändert oder zurückgenommen werden. Mods dürfen weder den Mehrspielermodus noch andere Spieler beeinflussen.</p>
+  </div>
+  <div class="pt-part">
+    <span class="pt-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15 9a4 4 0 1 0 0 6"/></svg></span>
+    <h3>Spielinhalte</h3>
+    <p>Auch wenn Coaster Galaxy World Mods duldet, darfst du Modelle, Texturen und andere Spielinhalte nicht automatisch für eigene Projekte übernehmen. Beachte bei externen Mods und Inhalten die Vorgaben der jeweiligen Rechteinhaber.</p>
+  </div>
+</div>
 </section>
 <div class="pt-usage" id="nutzung" role="region" aria-labelledby="usage-heading">
 <div class="pt-top"><h2 id="usage-heading">Nutzungshinweise</h2><div><a href="datenschutz.html">Datenschutz</a><a href="impressum.html">Impressum</a></div></div>
